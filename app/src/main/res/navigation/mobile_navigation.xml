@@ -7,19 +7,30 @@
 
     <fragment
         android:id="@+id/navigation_home"
-        android:name="com.example.publicsociety.ui.home.HomeFragment"
+        android:name="com.example.ewarga.ui.fragment.HomeFragment"
         android:label="@string/title_home"
         tools:layout="@layout/fragment_home" />
 
     <fragment
-        android:id="@+id/navigation_dashboard"
-        android:name="com.example.publicsociety.ui.dashboard.DashboardFragment"
-        android:label="@string/title_dashboard"
-        tools:layout="@layout/fragment_dashboard" />
+        android:id="@+id/navigation_request"
+        android:name="com.example.ewarga.ui.fragment.RequestFragment"
+        android:label="@string/title_request"
+        tools:layout="@layout/fragment_request" />
+
+    <fragment
+        android:id="@+id/navigation_qr"
+        android:name="com.example.ewarga.ui.fragment.QrFragment"
+        tools:layout="@layout/fragment_qr" />
 
     <fragment
         android:id="@+id/navigation_notifications"
-        android:name="com.example.publicsociety.ui.notifications.NotificationsFragment"
+        android:name="com.example.ewarga.ui.fragment.NotificationsFragment"
         android:label="@string/title_notifications"
         tools:layout="@layout/fragment_notifications" />
+
+    <fragment
+        android:id="@+id/navigation_profile"
+        android:name="com.example.ewarga.ui.fragment.ProfileFragment"
+        android:label="@string/title_profile"
+        tools:layout="@layout/fragment_profile" />
 </navigation>

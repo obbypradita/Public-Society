@@ -6,11 +6,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.publicsociety"
+    namespace = "com.example.ewarga"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.example.publicsociety"
+        applicationId = "com.example.ewarga"
         minSdk = 30
         targetSdk = 36
         versionCode = 1
@@ -64,12 +64,23 @@ dependencies {
     // optional - Kotlin Extensions and Coroutines support for Room
     implementation("androidx.room:room-ktx:${room_version}")
 
-    // ViewModel
-    val lifecycle_version = "2.9.2"
-    implementation("androidx.lifecycle:lifecycle-viewmodel-ktx:${lifecycle_version}")
+//    // ViewModel
+//    val lifecycle_version = "2.9.2"
+//    implementation("androidx.lifecycle:lifecycle-viewmodel-ktx:${lifecycle_version}")
 
     // Dagger Hilt DI
-    val di_hilt = "2.56.2"
-    implementation("com.google.dagger:hilt-android:$di_hilt")
-    ksp("com.google.dagger:hilt-android-compiler:$di_hilt")
+    val di_hilt_version = "2.56.2"
+    implementation("com.google.dagger:hilt-android:$di_hilt_version")
+    ksp("com.google.dagger:hilt-android-compiler:$di_hilt_version")
+
+    // Glide
+    val glide_version = "4.14.2"
+    implementation("com.github.bumptech.glide:glide:$glide_version")
+    ksp("com.github.bumptech.glide:ksp:$glide_version")
+
+    // retrofit
+    val retrofit_version = "2.9.0"
+    implementation("com.squareup.retrofit2:retrofit:$retrofit_version")
+// gson converter
+    implementation("com.squareup.retrofit2:converter-gson:$retrofit_version")
 }

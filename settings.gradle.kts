@@ -19,6 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Public Society"
+rootProject.name = "EWarga"
 include(":app")
  
